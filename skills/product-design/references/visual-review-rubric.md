@@ -1,48 +1,40 @@
 # Rendered-experience review rubric
 
-Use this reference during the independent visual review. Judge the implemented experience at its real target viewports and states, in the context of the approved direction and the user's task. Cite a rendered capture and task scenario for each material finding.
+Use this rubric to review the implemented product independently from engineering correctness. Judge actual renders at supported viewports, themes, and states against the approved prototype, task scenarios, and acceptance criteria. Compare like with like: same task, data, viewport, theme, and state. A pixel difference can direct attention, but does not establish whether a design is better.
 
-## Rating scale
+## Review coverage
 
-| Rating | Meaning |
-| --- | --- |
-| 0 — Fails | A core task, important information, or essential interaction is unusable or inaccessible. |
-| 1 — Weak | The product creates serious confusion, inconsistency, or avoidable effort. |
-| 2 — Needs work | The task is possible, but a noticeable flaw weakens clarity, craft, or confidence. |
-| 3 — Strong | The experience is coherent, clear, usable, and well resolved for its context. |
-| 4 — Exceptional | The design expresses a distinctive product identity while making the task feel notably clear, considered, and effortless. |
+Inspect each dimension and attach evidence. Do not replace findings with an overall self-assigned quality score.
 
-## Review dimensions
+1. **Product fit and identity:** visual and interaction choices suit the users, purpose, and approved direction.
+2. **Hierarchy and composition:** users can find primary tasks and understand relationships through intentional emphasis, typography, geometry, and spacing.
+3. **Information representation:** content, status, relationships, quantities, and changes are easy to interpret.
+4. **Interaction and state clarity:** controls behave predictably, feedback is clear, and progressive disclosure does not hide needed capability.
+5. **System-wide coherence:** changed surfaces and states feel like one product; approved patterns outside scope remain intact.
+6. **Responsive and accessible use:** the interface adapts to supported viewports and inputs with usable focus, semantics, contrast, non-color cues, zoom, and motion behavior.
+7. **Subtractive quality:** visible elements earn their place without removing useful context, capability, or orientation.
 
-Score each dimension separately and record concise evidence.
+## Evidence and findings
 
-1. **Product fit and identity:** the visual and interaction choices suit the product's users, purpose, and approved identity.
-2. **Hierarchy and composition:** users can find the primary task and understand relationships through intentional emphasis, typography, geometry, and spacing.
-3. **Information representation:** content, status, relationships, quantities, and changes are represented in ways that make meaning easy to understand.
-4. **Interaction and state clarity:** controls behave predictably and provide clear feedback across relevant states; progressive disclosure reduces noise without hiding needed capability.
-5. **System-wide coherence:** changed surfaces, shared components, and states feel like one product; approved patterns outside scope remain intact.
-6. **Responsive and accessible use:** the experience adapts to supported viewports and input modes, with usable focus, semantics, contrast, non-color cues, zoom, and motion behavior.
-7. **Subtractive quality:** each visible element earns its place; removing clutter has not removed useful context, capability, or orientation.
+For each core task, record the scenario, expected outcome, observed outcome, and rendered captures. For each material issue, record:
 
-## Finding format
-
-For each issue, record:
-
-- **Evidence:** screenshot or recording, viewport, state, and task step.
-- **Observation:** what a user sees or cannot do.
-- **Impact:** the resulting confusion, delay, error, exclusion, or loss of confidence.
-- **Cause:** the design or implementation decision that produces the result.
+- **Evidence:** screen or recording, route, viewport, theme, state, data, and task step.
+- **Observation:** what the user sees or cannot do.
+- **Impact:** confusion, delay, error, exclusion, or lost confidence.
+- **Comparison:** how it differs from the approved prototype or acceptance criterion.
+- **Cause:** the design or implementation decision that produced the result.
 - **Action:** the smallest correction that resolves the cause while preserving the approved direction.
-- **Regression risk:** related screens, states, or baselines that need another check.
+- **Regression risk:** related screens, states, or baselines to recheck.
 
-Prioritize blockers that prevent task completion, create data or safety risk, or exclude a user from an essential flow. Treat a major issue as a failed acceptance criterion. Fix moderate issues when they harm coherence or repeat across the product; record minor polish only when it has a clear user or identity benefit.
+Use **meets criteria**, **revision required**, or **unverified** for each dimension. Support each disposition with observations and rendered evidence. Use task metrics only when the measure, scenario, and conditions are documented; do not invent numeric aesthetic ratings.
 
-## Acceptance bar
+## Acceptance criteria
 
-- No dimension is below **3**.
-- Product fit and identity or hierarchy and composition reaches **4**, with that strength serving the product's users and task rather than adding decoration or effort.
+- Every core task has a recorded outcome under representative conditions, and required tasks complete as agreed.
+- The rendered hierarchy and composition match the approved direction and make task priorities clear.
+- Interaction feedback and relevant states are predictable and preserve required capability.
+- Responsive and accessibility checks pass for supported viewports and input modes.
+- Changed surfaces are coherent with the product system; unrelated approved baselines remain intact.
 - No unresolved blocker or major finding remains.
-- Required interactions and accessibility checks pass at representative supported viewports.
-- The rendered product honors the approved visual baseline, including areas outside the changed scope.
 
-Visual acceptance is independent of build or test status. A visually strong screen does not pass if its behavior is broken; correct behavior does not pass if the rendered experience misses the approved direction.
+Visual acceptance is independent of build or test status. A visually strong screen does not pass if behavior is broken; correct behavior does not pass if the rendered experience misses the approved baseline.

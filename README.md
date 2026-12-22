@@ -1,21 +1,37 @@
-# Agent Skills
+# Reusable Agent Skills
 
-A Git-backed collection of reusable, portable Agent Skills. Each skill lives in `skills/<name>/` and follows the [Agent Skills specification](https://agentskills.io/specification).
+An open-source collection of portable engineering workflows for compatible agent runtimes. Each skill is self-contained, uses the Agent Skills format, and keeps optional guidance in linked resources.
 
-## Acquire with Doctrine
+## Catalog
 
-Paste a skill directory URL into Doctrine's GitHub acquisition workspace. For Product Design & Visual Craftsmanship, use:
+- **[product-design](skills/product-design/SKILL.md)** — diagnose, design, refine, and validate software-product experiences with rendered prototypes and explicit approval gates.
 
-`https://github.com/anggaprytn/skills/tree/main/skills/product-design`
+## Structure
 
-Doctrine pins the selected branch to a commit when it inspects the source. Review and import the discovered skill through Doctrine's normal workflow.
+```text
+skills/<skill-name>/
+├── SKILL.md          # Required metadata and workflow instructions
+├── references/       # Optional task-specific guidance
+├── scripts/          # Optional repeatable helpers
+└── assets/           # Optional files used in generated work
+```
+
+Include optional directories only when they support the skill's workflow. Keep each skill's `SKILL.md` as its entry point and link to supporting resources from it.
+
+## Use
+
+Point a compatible agent runtime to a skill directory using that runtime's documented discovery or installation method. Keep the directory intact so relative links and optional resources remain available. Invoke the skill by name or through the runtime's task-selection behavior.
 
 ## Validate
 
-Install the official `skills-ref` validator from the [Agent Skills reference repository](https://github.com/agentskills/agentskills/tree/main/skills-ref), then run:
+Use the official [`skills-ref`](https://github.com/agentskills/agentskills/tree/main/skills-ref) validator:
 
 ```sh
 skills-ref validate skills/product-design
 ```
 
-The GitHub Actions workflow validates every skill directory on pushes and pull requests.
+The GitHub Actions workflow validates every skill directory on pushes and pull requests. See the [Agent Skills specification](https://agentskills.io/specification) for the portable skill format.
+
+## License
+
+Released under the [MIT License](LICENSE).
