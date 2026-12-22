@@ -12,11 +12,11 @@ Use for new or existing products, features, portfolios, commercial opportunities
 
 ## Make the strategic decision
 
-1. **Frame the decision.** Establish the objective, audience or beneficiaries, product maturity, decision horizon, available capabilities, constraints, and scale of commitment. Clarify what success means in context: commercial return where relevant, or utility, mission impact, learning, reliability, adoption, or sustainability where those matter. Include the cost of maintaining the status quo and the option to do nothing.
+1. **Frame the decision.** Establish the objective, audience or beneficiaries, product maturity, decision horizon, available capabilities, constraints, and scale of commitment. Clarify what success means in context: commercial return where relevant, or utility, mission impact, learning, reliability, adoption, or sustainability where those matter. Assess why the opportunity exists now, which enabling conditions are present or missing, and whether acting, waiting, or sequencing work differently changes the value or risk. Include the cost of maintaining the status quo and the option to do nothing.
 
 2. **Test the problem and alternatives.** Identify who has the problem, what they do today, and the problem's frequency, severity, consequences, and current workarounds. Assess adoption barriers and evidence that intended users will adopt; assess willingness to pay when it matters to the objective. Distinguish expressed interest from demonstrated behavior. Map direct competitors, substitutes, existing solutions, and unmet needs; consider relevant market and technology changes. Compare building with buying, integrating, reusing, consolidating, partnering, or not proceeding.
 
-3. **Assess strategic fit.** Specify the target audience, outcome, strategic identity, differentiated value, and credible reasons to choose or adopt the product over its alternatives. Make clear what the product is for and what it will not try to be. Test whether the differentiation is meaningful to that audience, supported by evidence, and hard to copy or likely to compound. Consider distribution, proprietary assets, workflow integration, network effects, switching costs, trust, and other advantages only where they apply. For a portfolio, compare each product's role, audience overlap, observed use, shared capabilities, dependencies, and the cost or user disruption of consolidation or retirement. Check who receives and captures the value.
+3. **Assess strategic fit.** Specify the target audience, outcome, strategic identity, differentiated value, and credible reasons to choose or adopt the product over its alternatives. Make clear what the product is for and what it will not try to be. Test whether the differentiation is meaningful to that audience, supported by evidence, and hard to copy or likely to compound. Where adoption matters, assess credible paths to reach, acquire or recruit, onboard, and retain intended users, including channel access, friction, cost, and evidence; do not mistake product superiority for distribution advantage. Consider proprietary assets, workflow integration, network effects, switching costs, trust, and other advantages only where they apply. For a portfolio, compare each product's role, audience overlap, observed use, shared capabilities, dependencies, and the cost or user disruption of consolidation or retirement. Check who receives and captures the value.
 
 4. **Assess economics and feasibility.** Account for development and operating effort, dependencies, support and acquisition costs where relevant, monetization, sustainability, and the value of the best alternative use of time and resources. Check available skills, capacity, partners, infrastructure, policy or technical constraints, and execution risks. Treat estimates as estimates, with assumptions and ranges grounded in evidence; do not invent demand, revenue, savings, or an advantage to make the case work.
 
@@ -24,7 +24,7 @@ Use for new or existing products, features, portfolios, commercial opportunities
 
 6. **Judge the commitment.** Compare expected user or mission impact, likely outcomes, uncertainty, reversibility, cost of delay, opportunity cost, strategic alignment, and second-order consequences. Use first-principles reasoning, subtractive strategy, comparative advantage, compounding value, and asymmetric upside or downside where they clarify the decision; none is a required framework. State the strongest credible case against the proposal and whether the product should exist at all. Do not equate technical novelty, feature count, or execution difficulty with strategic value.
 
-7. **Reduce consequential uncertainty.** Identify the few assumptions most capable of invalidating the thesis. When evidence is insufficient, propose the smallest credible experiment that can change the decision. Define observable success and failure conditions, what the experiment will and will not establish, and the next decision gate. Scale research and validation to the stakes and reversibility; do not burden a cheap, reversible test with an investment-grade research program.
+7. **Reduce consequential uncertainty.** Identify the few assumptions most capable of invalidating the thesis. When evidence is insufficient, propose the smallest credible experiment that can change the decision. Define observable success and failure conditions, what the experiment will and will not establish, and the next decision gate. For ongoing or material bets, identify developments, new evidence, or context-specific threshold changes that should trigger reassessment. Scale research and validation to the stakes and reversibility; do not burden a cheap, reversible test with an investment-grade research program.
 
 ## Evidence and research
 
@@ -41,9 +41,9 @@ Provide a decision-ready Strategic Decision Brief at the depth the choice warran
 - Executive recommendation and strategic objective, with success criteria.
 - Problem, audience, and existing behavior.
 - Market landscape, alternatives, and market dynamics.
-- Positioning, differentiated value, and defensibility.
-- Technology resilience, economics, opportunity cost, and feasibility.
-- Critical risks, assumptions, and counterarguments.
+- Positioning, differentiated value, defensibility, and distribution feasibility where adoption matters.
+- Timing, technology resilience, economics, opportunity cost, and feasibility.
+- Critical risks, assumptions, counterarguments, and reassessment triggers where material.
 - Smallest useful validation, decision gates, and next actions.
 
 A straightforward choice may need only a concise recommendation and reasoning. A consequential or hard-to-reverse investment may need a fuller brief. Avoid unsupported numerical scores, arbitrary weighted matrices, false precision, and generic frameworks that do not change the decision.
