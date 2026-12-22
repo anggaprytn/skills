@@ -54,7 +54,7 @@ Infer the mode and scope when clear. Ask only when the distinction would change 
 
 ### 4. Set creative direction and product identity
 
-**Do:** express the product promise and intended user impression. Define practical principles for hierarchy, typography, geometry, composition, density, color meaning, imagery, motion, and content tone as relevant. Let the product determine these choices; do not impose a universal palette, font, component style, or trend. For refinement, identify the identity anchors to preserve. For a reset, name the direction being replaced and what must remain.
+**Do:** express the product promise and intended user impression. Define the visual relationships that support it: type roles, spacing and padding, component geometry and optical alignment, hierarchy and grouping, surfaces, density, color meaning, and imagery or motion treatment as relevant. State where consistency matters and what content or task context warrants variation. Derive concrete values from the product; do not impose a universal scale, palette, font, component style, or trend. For refinement, identify the identity anchors to preserve. For a reset, name the direction being replaced and what must remain.
 
 **Deliver:** a direction statement, design principles, preservation boundaries, and important trade-offs.
 
@@ -107,7 +107,7 @@ Approval must identify the actual prototype and scope. If an existing product's 
 
 ### 9. Establish a coherent system and implement
 
-**Do:** translate the approved direction into reusable design roles and components at the level the product needs. Define semantic color and state roles, type hierarchy, spacing and geometry, layout behavior, feedback, and component variants from the approved identity. Use existing systems that fit; add shared abstractions when repeated behavior justifies them. Implement complete flows and states across the approved scope, not only a showcase screen. Preserve approved baselines outside scope.
+**Do:** translate the approved direction into reusable design roles and components at the level the product needs. Define semantic color and state roles, type hierarchy, spacing and geometry, layout behavior, feedback, and component variants from the approved identity. Compare equivalent components in their actual route and state contexts. Preserve variants justified by content, task, or emphasis; correct unexplained drift at the shared token, component, or layout rule that caused it instead of patching individual screens. Use existing systems that fit; add shared abstractions when repeated behavior justifies them. Implement complete flows and states across the approved scope, not only a showcase screen. Preserve approved baselines outside scope.
 
 **Deliver:** the implemented experience, necessary system decisions, and reasons for any prototype-to-product deviations.
 
