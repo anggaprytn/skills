@@ -19,7 +19,7 @@ Infer the mode and scope when clear. Ask only when the distinction would change 
 ## Working rules
 
 - **Design before implementation. Explore before committing.** For greenfield work and resets, build and compare two high-fidelity directions before broad production changes.
-- **Compare evidence under equivalent conditions.** Use the same representative task, content or data, viewport sizes, themes, and comparable interaction states for both directions. Capture actual renders; text and wireframes alone cannot pass the comparison gate.
+- **Compare evidence under equivalent conditions.** Use the same representative task, content or data, viewport sizes, themes, and comparable interaction states for both directions. Use screenshots for static composition and recordings or frame-level inspection for temporal behavior; text and wireframes alone cannot pass the comparison gate.
 - **Make the product coherent as a whole.** Align navigation, information, components, feedback, and states across the approved scope. Do not use a local redesign as permission to restyle unrelated surfaces.
 - **Reduce cognitive load while preserving capability.** Clarify hierarchy, group related information, remove competing detail, and reveal more when useful. Keep important actions and advanced capability findable and usable.
 - **Keep claims traceable.** Separate observed evidence, measurable task results, and hypotheses. Tie proposed changes to user needs, research, and the agreed acceptance criteria.
@@ -30,7 +30,7 @@ Infer the mode and scope when clear. Ask only when the distinction would change 
 
 ### 1. Understand the product and audit its rendered experience
 
-**Do:** establish the mode, scope, users, primary tasks, content, platform constraints, and success conditions. For an existing product, run the real interface and inspect important flows, hierarchy, density, responsive behavior, and relevant empty, loading, populated, error, and success states. Capture a reproducible baseline. For greenfield work without a rendered product, inspect the actual brief, user evidence, and product artifacts; state what does not yet exist.
+**Do:** establish the mode, scope, users, primary tasks, content, platform constraints, and success conditions. For an existing product, run the real interface and inspect important flows, hierarchy, density, responsive behavior, and relevant empty, loading, populated, error, and success states. Notice whether geometry stays stable across related views, navigation, and asynchronous changes. Capture a reproducible baseline. For greenfield work without a rendered product, inspect the actual brief, user evidence, and product artifacts; state what does not yet exist.
 
 **Deliver:** a concise product brief, task map, scope boundary, captures where available, and observations separated from assumptions.
 
@@ -50,7 +50,7 @@ Infer the mode and scope when clear. Ask only when the distinction would change 
 
 **Deliver:** a ranked diagnosis with evidence, user impact, likely cause, and design opportunity for each priority issue.
 
-**Gate:** the design opportunities address the causes of observed friction while preserving capabilities users still need. Keep the diagnosis provisional if the product could not be inspected.
+**Gate:** the design opportunities address observed friction while preserving the required capabilities identified in the product brief.
 
 ### 4. Set creative direction and product identity
 
@@ -72,7 +72,7 @@ For each direction, state its central idea, task flow, hierarchy, product fit, l
 
 ### 6. Prototype and render both directions
 
-**Do:** build high-fidelity prototypes of Direction A and Direction B; make them interactive when the environment allows. Use the same representative data, tasks, viewport sizes, supported themes, and common interaction states in both. Add direction-specific states only when an interaction model requires them, and label them separately. Include the states that affect the decision, such as populated, empty, loading, error, and completion states where relevant. Keep fidelity comparable so polish does not bias the comparison. Exercise each critical task. After any edit to either prototype, re-render both directions for the affected matched states and viewports and rerun affected task checks; never compare captures from different prototype revisions.
+**Do:** build high-fidelity prototypes of Direction A and Direction B; make them interactive when the environment allows. Use the same representative data, tasks, viewport sizes, supported themes, and common interaction states in both. Add direction-specific states only when an interaction model requires them, and label them separately. Include the states that affect the decision, such as populated, empty, loading, error, and completion states where relevant. Keep fidelity comparable so polish does not bias the comparison. Exercise complete critical sequences and inspect for flicker, layout shifts, remounts, focus loss, misleading transient states, and disruptive changes to unaffected elements. Use recordings or frame-level inspection for these temporal behaviors. After any edit to either prototype, re-render both directions for the affected matched states and viewports and rerun affected task checks; never compare captures from different prototype revisions.
 
 Render both directions and capture actual screens or recordings under the matched conditions. Provide runnable or clickable access when available. Wireframes and textual descriptions may explain the evidence but cannot replace it. If rendering or prototyping is unavailable, report the specific limit and keep the visual comparison and approval gate blocked.
 
@@ -82,7 +82,7 @@ Render both directions and capture actual screens or recordings under the matche
 
 ### 7. Compare and recommend
 
-**Do:** critically compare strengths, weaknesses, product fit, task outcomes, clarity, interaction predictability, responsive and accessible behavior, implementation implications, and trade-offs. Use observed outcomes and matched rendered evidence. If measurable user-task data is available, report its method and conditions. Do not invent numeric aesthetic scores or let a score replace findings.
+**Do:** critically compare strengths, weaknesses, product fit, task outcomes, visual craft, interaction continuity, spatial stability, responsive and accessible behavior, implementation implications, and trade-offs. Use observed outcomes and matched rendered evidence. If measurable user-task data is available, report its method and conditions. Do not invent numeric aesthetic scores or let a score replace findings.
 
 Recommend the stronger direction by name and explain why it best fits the product and acceptance criteria. State what it gives up and what remains uncertain. A balanced comparison is required even when one direction is the clear recommendation.
 
@@ -115,7 +115,7 @@ Approval must identify the actual prototype and scope. If an existing product's 
 
 ### 10. Validate the actual rendered product
 
-Run the product and inspect actual renders at representative supported viewport sizes, themes, and states. Exercise the same core tasks and compare the result with the approved prototype using equivalent data and conditions. Check keyboard use, focus order and visibility, semantics, contrast, non-color cues, zoom or text resizing, touch targets where relevant, reduced motion, and adjacent-flow regressions. Fix defects and repeat affected checks. Do not claim visual validation from source inspection alone.
+Run the product and inspect actual renders at representative supported viewport sizes, themes, and states. Compare static composition with screenshots captured under equivalent conditions. Record complete interaction sequences or inspect frames to find flicker, layout shifts, remounts, focus loss, misleading transient states, and disruptive changes to unaffected elements. Check that geometry remains stable across related views, navigation, and asynchronous changes, allowing only intentional transitions. When a shared component or interaction pattern changes, recheck its related surfaces and flows. Also check keyboard use, focus order and visibility, semantics, contrast, non-color cues, zoom or text resizing, touch targets where relevant, reduced motion, and adjacent-flow regressions. Fix defects and repeat affected checks. Component conformance or source inspection alone does not establish visual correctness.
 
 **Deliver:** rendered captures, task outcomes, accessibility and interaction findings, baseline comparisons, and remaining blockers.
 
@@ -125,9 +125,9 @@ Run the product and inspect actual renders at representative supported viewport 
 
 Run separate reviews. For visual craft, use [the rendered-experience review rubric](references/visual-review-rubric.md) against the approved baseline, task outcomes, and matched renders. Prefer a reviewer who did not implement the work. If unavailable, conduct a cold second pass from the user's perspective. Record evidence and findings rather than assigning unsupported quality scores. For engineering correctness, use the host project's relevant build, static checks, and tests. Do not let either review stand in for the other.
 
-**Deliver:** distinct visual and engineering results with evidence, unresolved issues, and clear pass, revision-required, or unverified dispositions.
+**Deliver:** distinct agent-verified visual and engineering results with evidence, unresolved issues, and clear meets-criteria, revision-required, or unverified dispositions. Record final human acceptance separately as accepted, pending, or not requested.
 
-**Gate:** finish only when visual acceptance criteria and relevant engineering checks pass. Report unavailable renders or checks as unverified.
+**Gate:** agent review and automated checks establish verification, not human acceptance. The prototype approval earlier in the workflow approves a design baseline, not the implemented rendering. For greenfield work, resets, or material refinements where final acceptance is in scope, mark it accepted only after the human explicitly approves the actual rendered product; if unavailable, report agent-verified with acceptance pending. Do not add a sign-off request for a low-risk refinement whose agreed scope does not require one. Report unavailable renders or checks as unverified.
 
 ## Completion report
 

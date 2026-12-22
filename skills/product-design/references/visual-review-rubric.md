@@ -7,21 +7,22 @@ Use this rubric to review the implemented product independently from engineering
 Inspect each dimension and attach evidence. Do not replace findings with an overall self-assigned quality score.
 
 1. **Product fit and identity:** visual and interaction choices suit the users, purpose, and approved direction.
-2. **Hierarchy and composition:** users can find primary tasks and understand relationships through intentional emphasis, typography, geometry, and spacing.
+2. **Visual craft and composition:** assess typography, alignment, proportions, spacing, density, geometry, visual rhythm, and overall composition as relationships across the rendered surface. Users can find primary tasks and understand content relationships. Component-level conformance alone is insufficient evidence of craftsmanship.
 3. **Information representation:** content, status, relationships, quantities, and changes are easy to interpret.
-4. **Interaction and state clarity:** controls behave predictably, feedback is clear, and progressive disclosure does not hide needed capability.
-5. **System-wide coherence:** changed surfaces and states feel like one product; approved patterns outside scope remain intact.
+4. **Interaction continuity and state clarity:** controls behave predictably, feedback is clear, and progressive disclosure does not hide needed capability. Across complete sequences, check for unintended flicker, layout shifts, remounts, focus loss, misleading transient states, and disruptive changes to unaffected elements.
+5. **Spatial and system coherence:** geometry remains stable across related views, navigation, and asynchronous state changes, except for intentional transitions. Shared patterns feel like one product, and approved baselines outside scope remain intact.
 6. **Responsive and accessible use:** the interface adapts to supported viewports and inputs with usable focus, semantics, contrast, non-color cues, zoom, and motion behavior.
 7. **Subtractive quality:** visible elements earn their place without removing useful context, capability, or orientation.
 
 ## Evidence and findings
 
-For each core task, record the scenario, expected outcome, observed outcome, and rendered captures. For each material issue, record:
+For each core task, record the scenario, expected outcome, observed outcome, and rendered captures. Use screenshots to inspect static composition. Use recordings or frame-level instrumentation to inspect temporal behavior; a screenshot cannot establish whether an interaction flickered, shifted layout, lost focus, or disrupted unaffected elements. For each material issue, record:
 
 - **Evidence:** screen or recording, route, viewport, theme, state, data, and task step.
 - **Observation:** what the user sees or cannot do.
 - **Impact:** confusion, delay, error, exclusion, or lost confidence.
 - **Comparison:** how it differs from the approved prototype or acceptance criterion.
+- **Sequence evidence:** for temporal issues, link the recording or frame observations and identify when the change occurred.
 - **Cause:** the design or implementation decision that produced the result.
 - **Action:** the smallest correction that resolves the cause while preserving the approved direction.
 - **Regression risk:** related screens, states, or baselines to recheck.
@@ -32,9 +33,11 @@ Use **meets criteria**, **revision required**, or **unverified** for each dimens
 
 - Every core task has a recorded outcome under representative conditions, and required tasks complete as agreed.
 - The rendered hierarchy and composition match the approved direction and make task priorities clear.
-- Interaction feedback and relevant states are predictable and preserve required capability.
+- Typography, alignment, proportions, spacing, density, geometry, rhythm, and overall composition work together beyond component-level conformance.
+- Interaction sequences preserve continuity and predictable feedback without unintended flicker, shifts, remounts, focus loss, misleading transient states, or disruption to unaffected elements.
+- Geometry stays spatially consistent across related surfaces, navigation, and asynchronous changes unless a transition is intentional.
 - Responsive and accessibility checks pass for supported viewports and input modes.
-- Changed surfaces are coherent with the product system; unrelated approved baselines remain intact.
+- When shared components or interaction patterns change, their related surfaces and flows are rechecked; unrelated approved baselines remain intact.
 - No unresolved blocker or major finding remains.
 
-Visual acceptance is independent of build or test status. A visually strong screen does not pass if behavior is broken; correct behavior does not pass if the rendered experience misses the approved baseline.
+Visual, engineering, and human-acceptance dispositions are separate. A passing build does not establish visual quality, and agent review does not establish human acceptance. When final acceptance is in scope, record it only after explicit human approval of the actual rendered product; otherwise distinguish pending or not requested from accepted. Correct behavior does not pass if the render misses the approved baseline.
