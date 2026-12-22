@@ -4,6 +4,7 @@ An open-source collection of portable product and engineering workflows for comp
 
 ## Catalog
 
+- **[agent-native-engineering](skills/agent-native-engineering/SKILL.md)** — design and operate secure, discoverable programmatic workflows that authorized agents can complete with minimal human intervention.
 - **[product-strategy](skills/product-strategy/SKILL.md)** — evaluate product necessity, positioning, alternatives, technology exposure, and investment decisions with evidence.
 - **[product-design](skills/product-design/SKILL.md)** — diagnose, design, refine, and validate software-product experiences with rendered prototypes and explicit approval gates.
 - **[experience-director](skills/experience-director/SKILL.md)** — create distinctive visual identities, crafted compositions, signature interactions, and purposeful motion for software experiences.
