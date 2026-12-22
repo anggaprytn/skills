@@ -5,6 +5,7 @@ An open-source collection of portable engineering workflows for compatible agent
 ## Catalog
 
 - **[product-design](skills/product-design/SKILL.md)** — diagnose, design, refine, and validate software-product experiences with rendered prototypes and explicit approval gates.
+- **[experience-director](skills/experience-director/SKILL.md)** — create distinctive visual identities, crafted compositions, signature interactions, and purposeful motion for software experiences.
 
 ## Structure
 
@@ -27,7 +28,10 @@ Point a compatible agent runtime to a skill directory using that runtime's docum
 Use the official [`skills-ref`](https://github.com/agentskills/agentskills/tree/main/skills-ref) validator:
 
 ```sh
-skills-ref validate skills/product-design
+for skill in skills/*/; do
+  [ -f "${skill}SKILL.md" ] || continue
+  skills-ref validate "$skill"
+done
 ```
 
 The GitHub Actions workflow validates every skill directory on pushes and pull requests. See the [Agent Skills specification](https://agentskills.io/specification) for the portable skill format.
