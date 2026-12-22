@@ -4,7 +4,9 @@ Use this guidance when the creative direction is open, a surface needs a memorab
 
 ## Find a concept that belongs to the product
 
-Start with a verified product quality, object, action, relationship, piece of language, or consequence. Let the concept make that evidence more visible or understandable. Do not add a metaphor that requires a logo, caption, or explanation to connect it to the product.
+Reuse product, user, and task evidence already established with `product-design`; do not repeat that discovery. When the visual direction is open, independently research a purposeful selection of relevant products, exceptional digital experiences, and useful cross-industry references. Inspect actual rendered experiences and interactions where accessible, paying attention to visual identity, typography, composition, imagery, narrative, and motion. Extract transferable principles and specific opportunities for this product to differ; do not imitate a finished look.
+
+Explore what the product represents beyond its immediate function: its purpose, value, ambition, or the transformation it makes possible. Start from a verified product quality, object, action, relationship, piece of language, or consequence. Ground symbolism, metaphor, atmosphere, scale, and environmental storytelling in verified product qualities and user context. Creative aspiration may shape feeling, but must not imply unsupported capabilities, evidence, or claims. Do not add a metaphor that needs a logo, caption, or explanation to connect it to the product.
 
 Try whichever lenses open useful territory:
 
@@ -14,7 +16,7 @@ Try whichever lenses open useful territory:
 - **Wildcard:** challenge a category convention while keeping the primary task clear.
 - **Other useful lenses:** place, material, voice, rhythm, journey, contrast, or change, when one reveals something specific about the project.
 
-Use one lens or combine a few. Do not manufacture four concepts or use every lens. When alternatives would help, make them materially different in focal point, silhouette, hierarchy, interaction, or central idea. Compare their product fit, what users can understand or do, repeated-use cost, implementation implications, and the trade-off each makes. Recommend the stronger direction with evidence; do not assign unsupported scores.
+Use one lens or combine a few. Do not manufacture four concepts or use every lens. When alternatives would help, make them materially different in focal point, silhouette, hierarchy, interaction, or central idea. If the consequential choice is hard to judge from words, use the lightest useful visual exploration: a moodboard, composition study, generated image, visual prototype, or motion storyboard. Use available capabilities without requiring a particular tool, provider, or artifact. Compare before committing to costly or hard-to-reverse implementation. Then weigh product fit, what users can understand or do, repeated-use cost, implementation implications, and the trade-off each makes. Recommend the stronger direction with evidence; do not assign unsupported scores.
 
 ## Direct the experience over time
 
@@ -35,7 +37,7 @@ Choose spatial composition to express the concept: focal point, silhouette, crop
 
 Temporarily hide the logo and brand name. Ask whether the composition, content, or interaction still has a recognizable relationship to this product. If it could be pasted into an unrelated project without losing meaning, strengthen the connection using verified product material instead of adding decorative effects.
 
-Treat familiar conventions—such as split heroes, gradient backdrops, floating cards, particle fields, or oversized display type—as deliberate choices, not defaults or forbidden styles. Before using one, identify its product-specific purpose and verify that it supports the task. Name the visual clichés, interactions, and claims that would give this project the wrong impression, and exclude them from the direction.
+Treat familiar conventions—generic SaaS compositions, cinematic or futuristic spectacle, split heroes, decorative gradients, floating cards, dashboard mockups, particle fields, oversized display type, 3D scenes, or elaborate animation—as deliberate choices, not defaults or forbidden styles. Before using one, identify its product-specific purpose and verify that it supports the task. Name the visual clichés, interactions, and claims that would give this project the wrong impression, and exclude them from the direction.
 
 Set creative latitude from the request and context:
 

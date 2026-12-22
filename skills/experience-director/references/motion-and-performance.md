@@ -1,6 +1,6 @@
 # Motion and visual performance
 
-Read this reference when a direction relies on animation, media, Canvas, WebGL, or another resource-intensive visual treatment. Start from a complete static composition and add motion only when it communicates something useful.
+Read this reference when a direction relies on animation, media, Canvas, WebGL, or another resource-intensive visual treatment. Start from a complete static composition. Motion may clarify behavior or materially strengthen identity, atmosphere, emotional resonance, or visual continuity; leave it out when it adds no value for this surface.
 
 ## Direct motion as interaction
 

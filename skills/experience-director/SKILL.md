@@ -53,7 +53,7 @@ When the direction is open, a signature moment needs invention, or a narrative c
 
 Build a complete static composition before adding motion. Establish the focal point, reading order, real content, and primary action; compose desktop and mobile intentionally instead of shrinking one layout. Write concise, task-led labels, status, and feedback in the product's voice. Use realistic copy and never invent claims.
 
-Carry the idea from entry to a clear settled state. Balance first-time delight with repeated-use efficiency. Add motion only when it explains a state, relationship, transformation, or action; essential content and controls must remain usable without it. Read [motion and performance guidance](references/motion-and-performance.md) when using significant animation, media, or procedural visuals.
+Carry the idea from entry to a clear settled state. Balance first-time delight with repeated-use efficiency. Add motion when it clarifies a state, relationship, transformation, or action, or materially strengthens identity, atmosphere, emotional resonance, or visual continuity. Essential content and controls must remain usable without it. Read [motion and performance guidance](references/motion-and-performance.md) when using significant animation, media, or procedural visuals.
 
 ### 4. Protect surface-specific needs
 
