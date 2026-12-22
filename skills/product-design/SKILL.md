@@ -34,7 +34,7 @@ Infer the mode from the request when its meaning is clear. Ask only when choosin
 
 **Deliver:** a short product brief, task map, scope boundary, baseline captures where available, and a list of observations separated from assumptions.
 
-**Gate:** the primary user and task are concrete enough to compare design choices. Resolve missing product facts only when they would change the direction.
+**Gate:** the primary user and task are concrete enough to compare design choices. Resolve missing product facts only when they would change the direction. If an existing product cannot be inspected or its capabilities inventoried, keep baseline and preservation claims provisional, request the missing screens, flows, or capability list, and limit approval to prototype exploration until those facts are confirmed.
 
 ### 2. Research relevant products and design systems
 
@@ -70,7 +70,7 @@ Infer the mode from the request when its meaning is clear. Ask only when choosin
 
 ### 6. Build a high-fidelity interactive prototype
 
-**Do:** prototype the critical journey at a fidelity that makes layout, typography, content, and interactions judgeable. Use the best available design or development environment, keeping experimental work bounded from production changes. Include realistic content and the states that influence decisions, such as empty, validation, success, and failure. Make the relevant controls and transitions work. Check at expected viewport classes and run task scenarios; observe whether users can understand what to do and what happened, rather than asking only which concept they prefer.
+**Do:** prototype the critical journey at a fidelity that makes layout, typography, content, and interactions judgeable. Use the best available design or development environment, keeping experimental work bounded from production changes. Include realistic content and the states that influence decisions, such as empty, validation, success, and failure. Make the relevant controls and transitions work. Check at expected viewport classes and run task scenarios; observe whether users can understand what to do and what happened, rather than asking only which concept they prefer. After a prototype change, rerun the affected scenarios and viewport checks before presenting it.
 
 **Deliver:** a runnable or clickable prototype, task scenarios, representative state and viewport captures, and findings that changed or confirmed the design.
 
@@ -82,7 +82,7 @@ Present the diagnosis, research takeaways, explored alternatives, chosen prototy
 
 **Deliver:** the approved prototype or revision, the approval decision, and the agreed scope recorded as the visual baseline.
 
-**Gate:** do not begin broad production implementation until this gate passes. The human may approve the same direction earlier in the active task, but preserve evidence of what was approved.
+**Gate:** do not begin broad production implementation until this gate passes. If an existing product's baseline or required capabilities remain unverified, approval covers prototype exploration only; confirm those facts before production implementation. The human may approve the same direction earlier in the active task, but preserve evidence of what was approved.
 
 ### 8. Establish a coherent design system and implement
 
