@@ -47,13 +47,13 @@ For an open-ended or high-impact direction, explore materially different creativ
 
 Use references to understand useful patterns, then make an original response to this product. Treat familiar interface tropes as defaults to question, not a template to imitate. Choose a signature moment that belongs to the product and earns the attention it takes. Visual complexity, expensive effects, and implementation difficulty are not measures of design quality.
 
+When the direction is open, a signature moment needs invention, or a narrative composition has several plausible approaches, use [art-direction guidance](references/art-direction.md). Skip it for small refinements and already approved directions.
+
 ### 3. Compose the complete experience before adding motion
 
-Direct the static composition first. Work through focal point, silhouette, crop, reading order, typography, color roles, imagery, scale, depth, texture, light, negative space, and content density as relevant. Write concise, task-led labels, status, and feedback in the product's voice; use real copy at realistic lengths and never invent claims. Make desktop and mobile compositions coherent in their own right; do not shrink a desktop layout until it becomes hard to read or use.
+Build a complete static composition before adding motion. Establish the focal point, reading order, real content, and primary action; compose desktop and mobile intentionally instead of shrinking one layout. Write concise, task-led labels, status, and feedback in the product's voice. Use realistic copy and never invent claims.
 
-Carry the idea from entry to settled interaction. Define the opening frame, the primary action, what triggers a meaningful change, which elements stay anchored, and what the user sees afterward. Balance first-time delight with the efficiency of repeated use. A static shift in scale or reading order can carry the idea without animation. Add motion only when it communicates a state, relationship, transformation, or user action that is harder to understand without it.
-
-For any meaningful animation, define its trigger, purpose, start and end states, interruption behavior, return or replay behavior, and reduced-motion alternative. Keep essential content and controls available without motion. Read [motion and performance guidance](references/motion-and-performance.md) when using significant animation, media, or procedural visuals.
+Carry the idea from entry to a clear settled state. Balance first-time delight with repeated-use efficiency. Add motion only when it explains a state, relationship, transformation, or action; essential content and controls must remain usable without it. Read [motion and performance guidance](references/motion-and-performance.md) when using significant animation, media, or procedural visuals.
 
 ### 4. Protect surface-specific needs
 
