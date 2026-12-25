@@ -1,6 +1,6 @@
 ---
 name: complexity-reduction
-description: Assess, plan, or implement capability-preserving reductions in product, software, infrastructure, workflow, or operational complexity. Use when deciding what to remove, consolidate, simplify, replace, defer, or retain.
+description: Reduce unnecessary lifecycle complexity within a chosen product or operational direction while preserving required outcomes and safeguards. Use when deciding what to simplify, remove, consolidate, replace, defer, or retain.
 license: MIT
 ---
 
@@ -8,7 +8,7 @@ license: MIT
 
 Eliminate the unnecessary; simplify the essential. Reduce total lifecycle complexity across people, software, operations, and change, not just lines of code, component counts, features, or infrastructure. Preserve the outcomes, safeguards, and flexibility that make the system effective and sustainable.
 
-Use this skill for products, features and portfolios; architectures and codebases; infrastructure and deployments; interfaces and user workflows; dependencies and integrations; configuration and administrative workflows; agent workflows; documentation; and engineering processes. Infer the appropriate mode from the request:
+Use this skill when the primary decision is how to reduce lifecycle burden while preserving required outcomes and safeguards. When the unresolved question is product necessity, positioning, timing, or portfolio investment, use `product-strategy`; this skill assesses complexity within the chosen direction. Infer the appropriate mode from the request:
 
 - **ASSESS:** identify causes and recommend justified reductions.
 - **PLAN:** define what must remain, sequence changes, and set verification criteria.
@@ -34,6 +34,5 @@ Use evidence suited to the change: runtime observation, dependency and usage ana
 
 ## Deliver proportionate decisions
 
-Provide a proportionate Complexity Reduction Brief: summarize the cause, preservation boundaries, chosen intervention, relevant alternatives, evidence, trade-offs, and verification. Include migration order, regression risks, or remaining justified complexity when they materially affect the decision. Distinguish observed effects from expected benefits and assumptions. Keep routine output concise, and avoid arbitrary reduction targets, unsupported scores, or reporting that does not help decide or verify the change.
+Provide a proportionate Complexity Reduction Brief: summarize the cause, preservation boundaries, chosen intervention, relevant alternatives, evidence, trade-offs, and verification. Include migration order, regression risks, or remaining justified complexity when they materially affect the decision. Keep routine output concise, and avoid arbitrary reduction targets, unsupported scores, or reporting that does not help decide or verify the change.
 
-Keep responsibilities clear when combining skills. `product-strategy` owns product necessity, timing, maturity, and strategic investment priorities across a portfolio. `economic-capture` owns commercial opportunity cost, economic returns, and allocation toward accessible value capture. `complexity-reduction` owns unnecessary resource consumption, lifecycle burden, and capacity released through simplification. `product-design` defines and validates the human-facing experience. `experience-director` establishes creative identity and experiential craft. `agent-native-engineering` enables secure, dependable programmatic integration and operation. Reuse their evidence and decisions rather than duplicating research, design, or approval work.
