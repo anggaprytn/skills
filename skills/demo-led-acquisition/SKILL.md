@@ -24,6 +24,8 @@ Separate verified facts, reasonable inferences, assumptions, and unknowns. Trans
 
 Select the least costly evidence that can answer the buyer's real question. Options include an existing portfolio example, a concise proposal or walkthrough, an interactive prototype, workflow simulation, integration proof, architecture visualization, operational view, before-and-after experience, or technical proof of concept. Build an application only when an application is the clearest proportionate proof. Show the consequential workflow or outcome, not a replica of the buyer's whole requested system.
 
+As AI-generated demonstrations become easier to produce, differentiate through buyer-specific insight, solution judgment, credible technical evidence, operational understanding, and meaningful business outcomes. Compare the requested approach with simpler or integration-first alternatives, including likely ownership costs and time to value. When evidence supports a better direction, demonstrate and explain it; do not manufacture distinction with unnecessary features, visual complexity, or unsupported claims.
+
 Choose fidelity according to evaluation criteria and uncertainty. Distinguish a concept, simulated workflow, functional proof, and production-ready implementation in both the artifact and its explanation. Label simulated data, mocked services, omitted failure paths, and unverified assumptions where they could affect the buyer's decision. Never imply that a simulated integration, production capability, or outcome is real.
 
 ## Inspect and compose available capabilities
@@ -36,7 +38,7 @@ When available and useful, compose `economic-capture` for commercial fit and opp
 
 Set a proportionate resource budget from opportunity quality and potential value. Include operator and agent time, compute, hosting, platform fees, maintenance, and the opportunity cost of delayed commitments. Favor static or client-side work when sufficient; add backend services, external integrations, or persistent infrastructure only when they materially strengthen proof and justify their cost.
 
-Make the buyer's problem and proposed outcome immediately understandable. Use relevant workflows, realistic synthetic data, functional interactions when they strengthen evidence, and a coherent professional presentation. Avoid generic templates, decorative complexity, speculative features, and technical detail that does not help the decision. Stop when the artifact answers the important question or further refinement is unlikely to increase buyer confidence. Keep free capability evidence distinct from paid discovery, production implementation, integration, support, and ownership. If asked for substantial unpaid implementation, bound the proof and propose a paid next phase.
+Assume the buyer has limited attention and competing proposals. Make the problem and principal value immediately understandable, with a clear starting point and concise walkthrough where useful. Minimize unnecessary authentication, setup, navigation, and explanation while preserving security and privacy. Use relevant workflows, realistic synthetic data, functional interactions when they strengthen evidence, and a coherent professional presentation. Avoid generic templates, decorative complexity, speculative features, and technical detail that does not help the decision. Stop when the artifact answers the important question or further refinement is unlikely to increase buyer confidence. Keep free capability evidence distinct from paid discovery, production implementation, integration, support, and ownership. If asked for substantial unpaid implementation, bound the proof and propose a paid next phase.
 
 ## Publish and verify when authorized
 
@@ -46,7 +48,7 @@ Inspect the actual artifact at the URL or in its local runtime; a successful bui
 
 ## Prepare a buyer-ready commercial offer
 
-Translate the evidence into a concise, personalized proposal for review. Connect the buyer's problem to the demonstrated solution direction, relevant capability evidence, and plausible business outcomes without unsupported guarantees. State what the artifact proves and does not prove. Recommend a paid scope, milestones, delivery approach, material assumptions or discovery needs, and a clear next commitment. Keep technical detail only where it informs the buyer's decision.
+Translate the evidence into a concise, personalized proposal for review. Assume the buyer may not open the demonstration: make the buyer's problem, relevance, principal value, and recommendation understandable from the proposal alone. Connect demonstrated evidence directly to the recommended paid scope and next commitment. Include relevant capability evidence and plausible business outcomes without unsupported guarantees, state what the artifact proves and does not prove, and recommend milestones, delivery approach, and material assumptions or discovery needs. Keep technical detail only where it informs the buyer's decision.
 
 Follow current platform rules for communication, links, payments, and solicitation. Preparing a proposal or artifact does not authorize sending it, contacting a prospect, publishing externally, spending money, or entering a commitment. Take those actions only when appropriately authorized.
 
