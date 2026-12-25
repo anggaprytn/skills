@@ -1,6 +1,6 @@
 # Rendered-experience review rubric
 
-Use this rubric to review the implemented product independently from engineering correctness. Judge complete rendered compositions at supported viewports, themes, and states against the approved prototype, task scenarios, and acceptance criteria. Include surrounding surfaces and viewport context so relationships are visible; isolated component captures cannot establish whole-screen coherence. Compare like with like: same task, data, viewport, theme, and state. A pixel difference can direct attention, but does not establish whether a design is better.
+Use this rubric to review the implemented product independently from engineering correctness. Judge complete rendered compositions at supported viewports, themes, and states against the approved direction, task scenarios, and acceptance criteria, using an approved prototype as a reference when one was part of exploration. Include surrounding surfaces and viewport context so relationships are visible; isolated component captures cannot establish whole-screen coherence. Compare like with like: same task, data, viewport, theme, and state. A pixel difference can direct attention, but does not establish whether a design is better.
 
 ## Review coverage
 
@@ -21,7 +21,7 @@ Choose representative routes and component instances that cover core tasks, shar
 - **Evidence:** screen or recording, route, viewport, appearance mode, state, data, and task step.
 - **Observation:** what the user sees or cannot do.
 - **Impact:** confusion, delay, error, exclusion, or lost confidence.
-- **Comparison:** how it differs from the approved prototype or acceptance criterion.
+- **Comparison:** how it differs from the approved direction, a prototype when one was used, or an acceptance criterion.
 - **Sequence evidence:** for temporal issues, link the recording or frame observations and identify when the change occurred.
 - **Cause:** the design or implementation decision that produced the result.
 - **Action:** the smallest correction that resolves the cause while preserving the approved direction.
@@ -56,6 +56,6 @@ These are review examples, not universal interaction prescriptions. Choose the s
 
 ## Acceptance criteria
 
-- Core tasks meet agreed outcomes under representative conditions, and comparisons use current renders of the approved baseline and implementation.
+- Core tasks meet agreed outcomes under representative conditions, and comparisons use current renders of the approved direction or criteria and implementation.
 - The experience preserves necessary capability and context, supports accessible and responsive use, and works coherently across affected routes, states, and flows.
 - Resolve material findings and blockers; mark unavailable evidence unverified. Keep visual, engineering, and human-acceptance dispositions separate.
