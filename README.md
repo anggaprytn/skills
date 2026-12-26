@@ -5,6 +5,7 @@ An open-source collection of portable strategic, product, and engineering workfl
 ## Catalog
 
 - **[agent-native-engineering](skills/agent-native-engineering/SKILL.md)** — design and operate secure, discoverable programmatic workflows that authorized agents can complete with minimal human intervention.
+- **[capability-architecture](skills/capability-architecture/SKILL.md)** — assess how capabilities across workflows, applications, infrastructure, and providers should fit together, where gaps or leverage exist, and how a system should evolve coherently.
 - **[complexity-reduction](skills/complexity-reduction/SKILL.md)** — eliminate unjustified system complexity while preserving essential capability, safeguards, and long-term sustainability.
 - **[demo-led-acquisition](skills/demo-led-acquisition/SKILL.md)** — turn qualified commercial opportunities into buyer-relevant evidence and paid commitments through bounded, purposeful demonstrations.
 - **[economic-capture](skills/economic-capture/SKILL.md)** — discover economically accessible opportunities and turn operator-specific advantages into evidence-based commercial decisions and measurable value capture.
