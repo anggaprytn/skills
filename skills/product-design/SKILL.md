@@ -1,18 +1,18 @@
 ---
 name: product-design
-description: Design, evaluate, refine, or fundamentally reset software-product experiences through rendered audits, research, materially different creative directions, purposeful design exploration, proportionate approval, implementation, and independent visual validation. Use for greenfield products, substantial redesigns, and targeted interface refinements.
+description: Design, evaluate, refine, or fundamentally reset software-product experiences through rendered audits, research, materially different product directions, purposeful design exploration, proportionate approval, implementation, and independent visual validation. Use for greenfield products, substantial redesigns, and targeted interface refinements.
 license: MIT
 ---
 
 # Product Design & Visual Craftsmanship
 
-Use this skill when product tasks, interaction patterns, information hierarchy, or visual identity need design work. Work from the product's users, tasks, constraints, and rendered experience rather than a preset aesthetic. Choose methods that fit the host product; do not assume a particular technology, platform, design system, or visual style.
+Use this skill when product tasks, interaction patterns, information hierarchy, or product outcomes need design work. Work from the product's users, tasks, constraints, and rendered experience rather than a preset aesthetic. Product-design establishes what the experience must do, for whom, and which outcomes and interaction requirements it must meet. When both product definition and open-ended creative expression are in scope, experience-director owns the creative thesis, visual identity, experiential ambition, and expressive interaction craft within the product scope. Either skill remains useful independently.
 
 ## Choose a mode and scale the work
 
-- **Greenfield design:** establish a product identity and interaction model. Run the full two-direction exploration and approval workflow. If no product or rendered baseline exists yet, distinguish available evidence from assumptions; do not invent existing capabilities.
-- **Fundamental product design reset:** reconsider an inadequate visual or interaction direction at its root. Run the full two-direction workflow and state which capabilities, content, constraints, and proven patterns must survive.
-- **Targeted refinement:** preserve the approved identity and focus on the requested surface. Choose how to explore by the uncertainty, implementation cost, reversibility, risk, and expected rework. Prefer reversible experiments in the actual local application, using representative data, existing components and design tokens, and realistic interaction states, when they provide sufficient confidence at lower total cost. A change's size alone does not justify a standalone prototype or an extra approval cycle. Use a standalone prototype only when it offers a meaningful advantage over local experimentation. Seek approval before consequential or hard-to-reverse changes, or when work crosses the agreed direction or scope. If the work changes the product's creative direction or system-wide structure, treat it as a reset.
+- **Greenfield design:** establish the product definition and interaction model. Explore distinct product directions when comparison can resolve meaningful uncertainty. If no product or rendered baseline exists yet, distinguish available evidence from assumptions; do not invent existing capabilities.
+- **Fundamental product design reset:** reconsider an inadequate product or interaction direction at its root. Explore alternatives in proportion to the uncertainty and state which capabilities, content, constraints, and proven patterns must survive. If a new visual thesis is also a consequential decision, define the product scope here and direct its creative expression through experience-director.
+- **Targeted refinement:** preserve the approved identity and focus on the requested surface. Choose how to explore by the uncertainty, implementation cost, reversibility, risk, and expected rework. Prefer reversible experiments in the actual local application, using representative data, existing components and design tokens, and realistic interaction states, when they provide sufficient confidence at lower total cost. A change's size alone does not justify a standalone prototype or an extra approval cycle. Use a standalone prototype only when it offers a meaningful advantage over local experimentation. Seek approval before consequential or hard-to-reverse changes, or when work crosses the agreed direction or scope. If the work changes the product direction or system-wide structure, treat it as a reset.
 
 Infer the mode and scope when clear. Ask only when the distinction would change the approval boundary or risk to the approved baseline. For an existing product that cannot be inspected or inventoried, mark its baseline and capability claims as provisional and request the missing screens, flows, or capability list before treating a direction as ready for production.
 
@@ -47,21 +47,21 @@ Infer the mode and scope when clear. Ask only when the distinction would change 
 
 **Gate:** the design opportunities address observed friction while preserving the required capabilities identified in the product brief.
 
-### 4. Set creative direction and product identity
+### 4. Define the product experience and identity constraints
 
-**Do:** express the product promise and intended user impression. Set interface language, typographic hierarchy, geometry, spacing, and layout constraints from the product's audience and tasks. Compose content widths, alignment, gutters, and whitespace around the workflow and its important states; let responsive layouts adapt while preserving a recognizable hierarchy. Make asymmetry serve content or task flow, and make approved values and relationships reproducible only where implementation needs them. Do not impose a universal scale, palette, font, or component style.
+**Do:** express the product promise and intended user impression. Define the product-level experience through audience, task structure, information architecture, content, interaction behavior, important states, and success conditions. Preserve existing identity anchors and establish visual constraints needed to support these outcomes; when the creative thesis, visual identity, or expressive interaction is itself a consequential open decision, leave that art-direction decision to experience-director. Validate any direction against product outcomes and task needs.
 
-Design empty, pending, stale, offline, partial, failed, and successful states around established outcomes, meaningful next actions, and recovery. Keep status claims accurate and preserve useful context. For detailed copy and state-message decisions, use [the information and microcopy reference](references/information-and-microcopy.md). For navigation shells and settings, read [the shell and settings reference](references/shell-and-settings.md). Use the rendered-experience review rubric for detailed composition checks. Treat borders, shadows, gradients, masks, motion, and edge accents as earned choices; prefer hierarchy, typography, spacing, subtle surface differentiation, and coherent interaction states over ornament. Judge them in the rendered composition and retain purposeful indicators; respect reduced-motion preferences. For refinements, preserve relevant identity anchors; for resets, state what is being replaced and what must survive.
+Design empty, pending, stale, offline, partial, failed, and successful states around established outcomes, meaningful next actions, and recovery. Keep status claims accurate and preserve useful context. For detailed copy and state-message decisions, use [the information and microcopy reference](references/information-and-microcopy.md). For navigation shells and settings, read the [shell and settings reference](references/shell-and-settings.md). Use the rendered-experience review rubric for detailed composition checks. Evaluate visual emphasis, surface treatments, and motion against intended product outcomes and identity; keep them when they communicate meaning or feeling without compromising clarity, access, or task success. Respect reduced-motion preferences. For refinements, preserve relevant identity anchors; for resets, state what is being replaced and what must survive.
 
 **Deliver:** a direction statement, design principles, preservation boundaries, and important trade-offs.
 
 **Gate:** the direction fits the product and each principle guides a visible decision.
 
-### 5. Develop distinct creative directions
+### 5. Develop distinct product directions
 
-For greenfield design and fundamental resets, develop **Direction A** and **Direction B** before selecting a direction. They must differ in a meaningful strategy such as composition, navigation, information hierarchy, density, or interaction model. A color, typeface, or decorative treatment change on the same structure is not a second direction. Keep the same product brief, task, and constraints for both.
+For greenfield design and fundamental resets, explore materially different product approaches when comparison will improve the decision. Meaningful differences can come from task flow, navigation, information hierarchy, or interaction model; a visual treatment change on the same product structure is not a second product direction. Keep the same product brief, task, and constraints across alternatives. Do not force a concept count when evidence supports one direction. For targeted refinements, use only as many alternatives as help resolve the actual decision.
 
-For each direction, state its central idea, task flow, hierarchy, product fit, likely strengths, weaknesses, implementation implications, and unresolved risks. For targeted refinement, use only as many directions as help resolve the actual decision.
+For each explored direction, state its central idea, task flow, hierarchy, product fit, likely strengths, weaknesses, implementation implications, and unresolved risks.
 
 **Deliver:** when alternatives are needed, direction briefs with enough layout and behavior detail to compare through local application experiments or standalone prototypes, as appropriate.
 
@@ -91,11 +91,11 @@ When alternatives were explored, recommend the stronger direction by name and ex
 
 ### 8. Obtain approval at consequential decision boundaries
 
-Seek approval before committing a consequential or hard-to-reverse change, replacing an established creative direction, or crossing the agreed scope. For greenfield work, resets, and other changes that require a direction decision, present current rendered evidence from the chosen exploration method, critical interactions and states, the comparison when alternatives were explored, and a recommendation. Ask the human to select a direction, request a hybrid, reject the options, or request iteration. Reversible experimentation within the authorized scope, including local changes in the actual application, does not require a separate prototype approval cycle.
+Seek approval before committing a consequential or hard-to-reverse change, replacing an established product direction or approved visual identity, or crossing the agreed scope. When approval is required, present current rendered evidence from the chosen exploration method, critical interactions and states, the comparison when alternatives were explored, and a recommendation. Ask the human to select a direction, request a hybrid, reject the options, or request iteration only when that decision is part of the approval boundary. When the user has authorized the direction and scope, take ownership of remaining design decisions and continue without adding an approval stage. Reversible experimentation within the authorized scope, including local changes in the actual application, does not require a separate prototype approval cycle.
 
 - **Selection:** record the chosen direction and implementation scope.
 - **Hybridization:** state which elements come from each direction, resolve conflicts into one coherent system, render the hybrid under the same conditions, and seek approval for that direction when required.
-- **Rejection:** return to the diagnosis or creative direction and explore the smallest set of new alternatives needed to resolve the issue. Do not commit consequential implementation before approval.
+- **Rejection:** return to the diagnosis or product direction and explore the smallest set of new alternatives needed to resolve the issue. Do not commit consequential implementation before approval.
 - **Iteration:** update the requested direction or implementation, rerun affected scenarios and render checks, then seek approval for the revision when required.
 
 Approval must identify the direction and scope; it need not identify a standalone artifact. If an existing product's baseline or required capabilities are still unverified, approval covers the explored direction and stated assumptions; verify those facts before making commitments that depend on them.

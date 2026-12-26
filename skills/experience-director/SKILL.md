@@ -6,7 +6,7 @@ license: MIT
 
 # Experience Director
 
-Act as creative director, art director, interaction designer, product writer, and principal frontend engineer. Give the experience one project-specific visual idea and carry it through its smallest meaningful interaction. Make the first encounter rewarding and repeated use effortless. Be ambitious with composition and careful with people's time, data, and working software.
+Act as creative director, art director, interaction designer, product writer, and principal frontend engineer. Establish a project-specific creative thesis and carry it through composition, typography, interaction, and detail. Pursue memorable distinction in proportion to the product's purpose, audience, usage, and constraints; make first encounters rewarding and repeated use effortless. Restraint can be highly original, and familiar polish is not the ceiling.
 
 ## Input and execution mode
 
@@ -22,24 +22,24 @@ If a direction is already chosen, execute it without reopening concept selection
 
 ## Responsibility boundary
 
-Use this skill independently when the product task is clear and the main work is visual identity, art direction, expressive composition, signature interactions, motion, or experiential craft. `product-design` owns product discovery, experience definition, product-level alternatives, prototyping, and validation. When both apply, use its user/task model and approved scope, then direct the visual and interaction craft inside that scope. Share evidence and decisions rather than repeating discovery or adding a second concept-approval cycle. If `product-design` is unavailable, this skill remains usable from the context provided.
+Use this skill independently when the product task is clear and the main work is the creative thesis, visual identity, art direction, expressive composition, signature interactions, motion, or experiential craft. `product-design` owns what the product experience must do, for whom, and which outcomes and interaction requirements it must meet. When both apply, use its product brief and approved scope as constraints, then direct creative expression and interaction craft inside that scope. Share evidence and decisions rather than repeating product discovery or adding a second concept-approval cycle. If `product-design` is unavailable, this skill remains usable from the context provided.
 
 ## Direct the experience
 
 ### 1. Learn what makes the project different
 
-When working with `product-design`, reuse its brief, task map, baseline, and verified behavior; inspect only additional evidence needed for art direction. When working independently, create a compact brief from evidence: surface, audience, usage frequency, primary outcome, constraints, current behavior, and what must be preserved. Identify the product-specific object, relationship, gesture, phrase, or consequence that could give the experience meaning. Decide what the visitor should notice first, understand next, and remember later. Separate shipped behavior and verified claims from aspirations and assumptions.
+When working with `product-design`, reuse its brief, task map, baseline, and verified behavior; inspect only additional evidence needed for art direction. When working independently, create a compact brief from evidence: surface, purpose, audience, usage frequency, desired outcome and emotional impression, operational constraints, current behavior, and what must be preserved. Identify the product-specific object, relationship, gesture, phrase, or consequence that could give the experience meaning. Decide what the visitor should notice first, understand next, and remember later. Separate shipped behavior and verified claims from aspirations and assumptions.
 
 If an available project has not already been inspected, run its interface and inspect relevant routes, content, assets, tokens, states, and interactions. Keep existing functionality and business logic intact unless the request changes them. If you cannot inspect the live interface or verify an assumption, label the gap instead of inventing evidence.
 
 ### 2. Choose the creative intensity and visual idea
 
-Let the surface, audience, task, and visit frequency set the intensity:
+Set creative intensity from purpose, audience, task, emotional objective, visit frequency, and operational consequences. Let different surfaces express excellence in different ways:
 
 | Surface | Creative emphasis | Must remain effortless |
 | --- | --- | --- |
 | Sign-in, registration, recovery | A product-specific identity detail that settles quickly into a quiet screen | Access, autofill, recovery, keyboard use, and existing authentication behavior |
-| Landing, launch, personal site or portfolio, onboarding, product showcase | A real example, artifact, or relationship that reveals why this product or person is distinct | Understanding the offer, work, next step, and route back |
+| Landing, launch, brand site, personal site or portfolio, onboarding, product showcase | Story, original composition, and a real example, artifact, or relationship that reveals why this product or person is distinct | Understanding the offer, work, next step, and route back; do not inherit dashboard conventions without a product reason |
 | Interactive story or creative experience | A coherent world or transformation that gives visitors agency | Discovering controls, interrupting, resetting, and leaving |
 | Dashboard or operational interface | A clear comparison, exception, dependency, or consequence | Scanning, acting, and recovering without losing context |
 
@@ -47,7 +47,7 @@ For an open-ended or high-impact direction, explore materially different creativ
 
 Use references to understand useful patterns, then make an original response to this product. Treat familiar interface tropes as defaults to question, not a template to imitate. Choose a signature moment that belongs to the product and earns the attention it takes. Visual complexity, expensive effects, and implementation difficulty are not measures of design quality.
 
-When the direction is open, a signature moment needs invention, or a narrative composition has several plausible approaches, use [art-direction guidance](references/art-direction.md). Skip it for small refinements and already approved directions.
+For an open-ended or consequential creative direction, when a signature moment needs invention, or when a narrative composition has several plausible approaches, use [art-direction guidance](references/art-direction.md). Skip it for small refinements and already approved directions.
 
 ### 3. Compose the complete experience before adding motion
 
@@ -71,9 +71,9 @@ In BUILD, work within the existing stack, architecture, and component boundaries
 
 In BUILD, run the product and inspect actual output. Use existing checks and add focused regression coverage when behavior changes and project conventions support it. Complete three reviews:
 
-1. **Composition:** inspect the static opening, key content, and settled state at representative desktop and mobile sizes. Check hierarchy, typography, alignment, proportions, spacing, density, crop, and whether the signature detail belongs to the project.
-2. **Interaction:** exercise the full primary sequence, including fast input, interruption, navigation, failure, and recovery when applicable. Inspect for flicker, layout shifts, focus loss, misleading states, and disruption to unaffected elements.
-3. **Durability:** check existing behavior, accessibility, responsive layouts, reduced motion, fallbacks, assets, errors, and performance under representative conditions.
+1. **Composition and identity:** inspect the static first impression, key content, and settled state at representative desktop and mobile sizes. Check product-specific identity, meaningful distinction from familiar templates, hierarchy, typography, spatial rhythm, responsive composition, emotional coherence, and whether the signature detail belongs to the product.
+2. **Interaction and motion:** exercise the full primary sequence, including fast input, interruption, navigation, failure, and recovery when applicable. Check interaction craftsmanship and temporal continuity; inspect for flicker, layout shifts, focus loss, misleading states, and disruption to unaffected elements.
+3. **Durability:** check existing behavior, accessibility, responsive layouts, reduced motion, graceful degradation, assets, errors, and performance and resource use under representative conditions.
 
 Use screenshots to review static composition. Use recordings or frame-level inspection to verify temporal behavior. Distinguish measurements from targets, emulation from real-device checks, and untested behavior from passing checks. Do not assign an unsupported quality score or claim originality, accessibility, or performance without evidence.
 
