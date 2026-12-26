@@ -1,6 +1,6 @@
 # Reusable Agent Skills
 
-An open-source collection of portable product and engineering workflows for compatible agent runtimes. Each skill is self-contained, uses the Agent Skills format, and keeps optional guidance in linked resources.
+An open-source collection of portable strategic, product, and engineering workflows for compatible agent runtimes. Each skill is self-contained, uses the Agent Skills format, and keeps optional guidance in linked resources.
 
 ## Catalog
 
@@ -11,6 +11,7 @@ An open-source collection of portable product and engineering workflows for comp
 - **[product-strategy](skills/product-strategy/SKILL.md)** — evaluate product necessity, positioning, alternatives, technology exposure, and investment decisions with evidence.
 - **[product-design](skills/product-design/SKILL.md)** — diagnose, design, refine, and validate software-product experiences with rendered prototypes and explicit approval gates.
 - **[experience-director](skills/experience-director/SKILL.md)** — create distinctive visual identities, crafted compositions, signature interactions, and purposeful motion for software experiences.
+- **[strategic-foresight](skills/strategic-foresight/SKILL.md)** — investigate emerging change, plausible futures, and evidence-based strategic positioning across domains.
 
 ## Structure
 
