@@ -12,6 +12,15 @@ Act as creative director, art director, interaction designer, product writer, an
 
 Start from any available combination of a sentence, screenshots, references, URLs, repository, product description, or brief. Screenshots are optional. Inspect accessible source, rendered surfaces, assets, design tokens, interactions, and constraints independently; a screenshot shows one frame, not behavior. If no direction is supplied, take creative ownership from the evidence. Ask only when a missing fact blocks a consequential decision; if the subject itself is unknown, ask what product or surface to direct.
 
+Choose a **creative approach** separately from the delivery mode below. Infer it from the user's intent, available evidence, implementation constraints, and the value of preserving existing craft:
+
+- **Creative discovery:** establish a distinctive direction when the concept is unresolved. Explore only enough to resolve meaningful creative uncertainty; use [art-direction guidance](references/art-direction.md).
+- **Concept transfer:** translate an approved direction into a self-contained specification for native implementation. Use [creative-transfer guidance](references/creative-transfer.md).
+- **Fidelity preservation:** retain approved artwork, rendering logic, animation, and visual details when their original craft materially matters. Choose direct porting, selective reuse, or native recreation by their actual trade-offs; use [creative-transfer guidance](references/creative-transfer.md).
+- **Targeted refinement:** address identified weaknesses while preserving successful decisions. Do not reopen the full direction unless evidence shows its premise is the problem.
+
+Approaches may combine when useful. Do not make prototypes, multiple variants, or direct source porting mandatory.
+
 Infer one mode from the request:
 
 - **SPEC** is the default. Establish the direction and provide a self-contained, implementation-ready specification without editing project files.
@@ -53,7 +62,7 @@ For an open-ended or consequential creative direction, when a signature moment n
 
 Build a complete static composition before adding motion. Establish the focal point, reading order, real content, and primary action; compose desktop and mobile intentionally instead of shrinking one layout. Write concise, task-led labels, status, and feedback in the product's voice. Use realistic copy and never invent claims.
 
-Carry the idea from entry to a clear settled state. Balance first-time delight with repeated-use efficiency. Add motion when it clarifies a state, relationship, transformation, or action, or materially strengthens identity, atmosphere, emotional resonance, or visual continuity. Essential content and controls must remain usable without it. Read [motion and performance guidance](references/motion-and-performance.md) when using significant animation, media, or procedural visuals.
+Carry the idea through the full temporal experience, from initialization and loading through asset readiness, transitions, and the settled state. Prevent unintended theme flashes, blank artwork regions, abrupt reveals, layout shifts, and unnecessary loading overlays. Keep essential interactions immediately available whenever application state permits. Balance first-time delight with repeated-use efficiency. Add motion when it clarifies a state, relationship, transformation, or action, or materially strengthens identity, atmosphere, emotional resonance, or visual continuity. Essential content and controls must remain usable without it. Read [motion and performance guidance](references/motion-and-performance.md) when using significant animation, media, or procedural visuals.
 
 ### 4. Protect surface-specific needs
 
@@ -69,7 +78,13 @@ In BUILD, work within the existing stack, architecture, and component boundaries
 
 ### 6. Inspect, refine, and report evidence
 
-In BUILD, run the product and inspect actual output. Use existing checks and add focused regression coverage when behavior changes and project conventions support it. Complete three reviews:
+In BUILD, run the product and inspect actual output. Use existing checks and add focused regression coverage when behavior changes and project conventions support it. Review these kinds of fidelity together:
+
+- **Structural:** content, hierarchy, geometry, and responsive behavior.
+- **Visual:** optical alignment, typography, spatial rhythm, contrast, depth, negative space, and material relationships.
+- **Experiential:** interaction meaning, motion continuity, timing, and the experience from first frame through settled state.
+
+Structural correctness can coexist with a visual or experiential regression. When preserving an approved experience, compare rendered evidence in matched states and conditions; retain successful creative decisions and revert refinements that demonstrably weaken the identity or experience. Complete three reviews:
 
 1. **Composition and identity:** inspect the static first impression, key content, and settled state at representative desktop and mobile sizes. Check product-specific identity, meaningful distinction from familiar templates, hierarchy, typography, spatial rhythm, responsive composition, emotional coherence, and whether the signature detail belongs to the product.
 2. **Interaction and motion:** exercise the full primary sequence, including fast input, interruption, navigation, failure, and recovery when applicable. Check interaction craftsmanship and temporal continuity; inspect for flicker, layout shifts, focus loss, misleading states, and disruption to unaffected elements.
