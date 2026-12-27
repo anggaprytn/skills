@@ -30,6 +30,14 @@ Preserve timestamp precision and sort or filter by underlying temporal values, n
 
 These principles are reflected differently across design systems; use their guidance as evidence, not as a template for another product's locale, thresholds, or operational needs: [Atlassian date and time](https://atlassian.design/foundations/content/date-time), [GitLab Pajamas date and time](https://design.gitlab.com/content/date-and-time/), [HashiCorp Helios date and time](https://helios.hashicorp.design/content/components/date-and-time), [Maersk date and time](https://designsystem.maersk.com/guidelines/date-and-time/), and [HPE date and time](https://design-system.hpe.design/foundation/date-and-time).
 
+## Represent numerical information
+
+Use coherent, locale-aware formats for quantities, currencies, percentages, durations, storage, rates, and measurement units. Use the same convention for equivalent meanings unless task or precision justifies a difference. Make the unit, currency, denominator, and relevant time period clear where context does not already supply them. Choose precision, rounding, and compact notation for the decision and data quality; do not make estimates look more exact than they are. Keep related metrics comparable in unit, period, denominator, aggregation, and precision, or make differences explicit. Expose the exact value when a rounded or compact display could affect a decision. Align numeric columns and use tabular numerals when they improve scanning or visual stability and suit the locale and reading direction. Keep formatting separate from underlying values used for calculations, sorting, filtering, and exports. Distinguish zero from unknown, unavailable, stale, not applicable, and incomplete data instead of using a blank or zero to mean several things.
+
+## Choose useful data representations
+
+Choose a chart for the question it helps answer, such as a trend, distribution, relationship, or comparison. Prefer a text value or table when it communicates the needed information more directly. Use truthful axes, baselines, scales, and units; keep comparison scales consistent when comparison depends on it. State aggregation periods, denominators, freshness, and uncertainty when they affect interpretation. Distinguish a missing observation from zero, and avoid precision or certainty the data does not support. Show uncertainty when omitting it could materially change interpretation, without adding detail that does not help the decision. Provide an accessible text summary or equivalent for important chart findings and do not rely on color alone to identify series or meaning.
+
 ## Describe system state accurately
 
 Use the product's real operation and data model to distinguish states that have different consequences. As applicable, distinguish request acceptance, execution in progress, confirmed success, partial success, failure, and an uncertain outcome. A queued or locally saved change is not necessarily synchronized or confirmed by a remote service. Do not imply completion because a request was accepted, and do not claim an outcome until the relevant evidence establishes it. If the result cannot be established, say what is known and keep status checking or recovery available.
@@ -41,6 +49,14 @@ Make feedback proportionate to consequence, duration, and reversibility. Routine
 When an outcome is established, reconcile the visible interface with it: update affected data and available actions, remove obsolete pending indicators or selections, and close completed transient surfaces when no further decision remains. Preserve useful focus, scroll position, and input. Choose whether to stay in place, open the resulting resource, return to the prior context, or present a next action according to the user's likely continuation; avoid automatic navigation without a task-specific reason. These choices depend on the operation and product, so do not make dismissal or navigation behavior universal.
 
 For errors and recovery, explain the actual problem and its effect in terms users can act on. State whether work was preserved, changed, or left pending only when verified. Offer a relevant next step when one exists, and preserve user input through recoverable failures. Keep sensitive diagnostic details out of user-facing messages while providing enough information for a safe decision and recovery.
+
+## Distinguish empty and unavailable states
+
+Represent first-use or unconfigured areas, genuinely empty collections, no matches after search or filtering, restricted or unavailable information, failed retrieval, partial or stale data, and a healthy state with no problems to address according to what actually happened. Give a reason, recovery, or next action only when it helps; keep useful search, filter, navigation, and recovery context available. Do not present every absence as an error or add an illustration, explanation, or call to action without a user need.
+
+## Preserve meaning in variable content
+
+Design for incomplete and variable content. Choose wrapping, truncation, overflow, responsive restructuring, or disclosure according to the task and whether users need to scan, compare, copy, or act on the content. When a consequential name, identifier, URL, number, or timestamp is shortened, provide a usable way to inspect or copy its complete value. Make missing, partial, inconsistent, or stale information clear where it changes interpretation or action. Keep unavoidable two-dimensional content, such as a wide data table, usable within its own context so it does not make unrelated page content inaccessible.
 
 ## Review the surface and find shared causes
 
