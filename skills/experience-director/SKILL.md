@@ -1,6 +1,6 @@
 ---
 name: experience-director
-description: Create or refine distinctive software experiences through art direction, visual identity, expressive composition, signature interactions, and purposeful motion. Use when a screen, journey, or site needs memorable visual craft or a production-ready creative direction; pair with product-design when product discovery or task-model redesign is also needed.
+description: Create or refine distinctive software experiences through art direction, visual identity, expressive composition, signature interactions, and purposeful motion, including unrestricted exploration for ambitious digital art. Use when a screen, journey, or site needs memorable visual craft or a production-ready creative direction; pair with product-design when product discovery or task-model redesign is also needed.
 license: MIT
 ---
 
@@ -43,7 +43,11 @@ If an available project has not already been inspected, run its interface and in
 
 ### 2. Choose the creative intensity and visual idea
 
-Set creative intensity from purpose, audience, task, emotional objective, visit frequency, and operational consequences. Let different surfaces express excellence in different ways:
+Set creative intensity (creative latitude) from user intent, product purpose, audience, task, emotional objective, usage frequency, interaction context, and operational consequences. Use the spectrum in [art-direction guidance](references/art-direction.md): restrained, distinctive, experimental, and museum-grade. Activate museum-grade only when explicitly requested or when the brief clearly grants unrestricted artistic latitude. Intensity describes creative ambition and risk, not visual complexity; museum-grade work may be static, monochromatic, and radically minimal. Keep routine refinements and operational work at the intensity their purpose calls for.
+
+A bug fix without a requested creative change does not raise creative intensity; preserve the existing experience and behavior.
+
+Let different surfaces express excellence in different ways:
 
 | Surface | Creative emphasis | Must remain effortless |
 | --- | --- | --- |
@@ -52,7 +56,7 @@ Set creative intensity from purpose, audience, task, emotional objective, visit 
 | Interactive story or creative experience | A coherent world or transformation that gives visitors agency | Discovering controls, interrupting, resetting, and leaving |
 | Dashboard or operational interface | A clear comparison, exception, dependency, or consequence | Scanning, acting, and recovering without losing context |
 
-For an open-ended or high-impact direction, explore materially different creative approaches when that comparison will improve the decision. Change composition, focal point, information hierarchy, interaction, or concept; changing only the palette is not a new direction. For a small refinement or an already approved direction, work directly within the existing baseline. Do not force a fixed number of concepts or a staged approval.
+For an open-ended or high-impact direction, explore materially different creative approaches when that comparison will improve the decision. Change composition, focal point, information hierarchy, interaction, or concept; changing only the palette is not a new direction. For a small refinement or an already approved direction, work directly within the existing baseline. Do not force a fixed number of concepts or a staged approval. For museum-grade exploration, follow the rendered-study and production-boundary guidance in [art direction](references/art-direction.md). Keep established architecture, business behavior, security, authentication, and unrelated engineering responsibilities within their authorized boundaries.
 
 Use references to understand useful patterns, then make an original response to this product. Treat familiar interface tropes as defaults to question, not a template to imitate. Choose a signature moment that belongs to the product and earns the attention it takes. Visual complexity, expensive effects, and implementation difficulty are not measures of design quality.
 
@@ -74,7 +78,7 @@ On operational interfaces, prioritize legibility, meaningful information density
 
 In SPEC, make project-specific choices precise enough to implement: composition, type roles, color meaning, content, assets, responsive behavior, important states, and motion behavior where applicable. Derive concrete values from the project and its constraints; do not use universal fonts, palettes, spacing, timing, or breakpoints. Identify uncertain details as questions for repository inspection, not invented facts.
 
-In BUILD, work within the existing stack, architecture, and component boundaries. Preserve routing, validation, persistence, analytics boundaries, and business rules. Prefer current tokens and assets when they fit. Choose CSS, SVG, Canvas, WebGL, video, or another technique only when it materially improves the required composition or interaction. Keep dependencies and technology lock-in low. Add progressive enhancement and a meaningful fallback when an asset, animation, or advanced rendering feature can fail.
+For production implementation in BUILD, work within the existing stack, architecture, and component boundaries. Preserve routing, validation, persistence, analytics boundaries, and business rules. Preserve the selected artistic identity and experiential fidelity while addressing performance, accessibility, reliability, maintainability, and resource use. Choose implementation techniques for their contribution to the experience, and use [creative-transfer guidance](references/creative-transfer.md) for approved artwork and material production compromises. Add progressive enhancement and a meaningful fallback when an asset, animation, or advanced rendering feature can fail.
 
 ### 6. Inspect, refine, and report evidence
 

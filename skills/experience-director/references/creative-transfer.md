@@ -25,4 +25,6 @@ Choose native recreation when the reference communicates a direction whose inten
 
 The approved prototype or reference may define visual intent. The existing application remains authoritative for supported capabilities, business logic, security, and operational behavior. Do not invent functionality or change security policy to match a visual artifact.
 
+In production, preserve the selected artistic identity and experiential fidelity while engineering for performance, accessibility, reliability, maintainability, and resource use. Provide a graceful fallback when rendering or media can fail, but do not silently replace approved artwork with a substantially inferior approximation. If a production constraint requires a material creative compromise, explain the trade-off and resolve the direction before substituting it.
+
 When preserving an approved experience, compare implementation and reference through rendered captures and recordings in matched states and conditions. Review structural, visual, and experiential fidelity together. Cleaner code or more sophisticated rendering does not prove improvement: identify creative regression, retain successful decisions, and revert refinements when evidence shows they weaken the original identity or experience. If the source or a needed state is unavailable, state the fidelity limit clearly.
