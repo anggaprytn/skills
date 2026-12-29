@@ -12,6 +12,8 @@ Preserve orientation and useful scroll, selection, focus, and input across navig
 
 ## Collections and search results
 
+Reason about plausible collection volumes from 0 and 1 record through 10, 100, 1,000, and 10,000+ where those sizes fit the expected workload. Use the relevant breakpoints to see when empty-state guidance, search, filtering, compact rows, bounded pagination, virtualization, or bulk actions materially help; do not add every scaling mechanism by default. For dense operational records, prefer compact tables when scanning and comparing rows is central, and use a detail drawer when deeper inspection should preserve collection context.
+
 Make search, filtering, sorting, and selection coherent for the collection and task. Keep active queries, filters, and sort order understandable and easy to change or clear; show result counts that match the actual scope. Make selection counts accurate and distinguish selected visible rows or the current page from all matching results. Make any action that expands selection to unseen results explicit, and keep selection behavior predictable when filters, sorting, or pages change. Keep row and bulk actions discoverable and usable with keyboard and touch.
 
 Preserve useful query, filter, sort, scroll, and selection context when users move from a collection to a detail view and return. Refresh affected records without resetting unrelated context; explain material changes to results or selection. Choose pagination, continuous loading, or virtualization according to the task, dataset scale, and users' need to compare, locate, and return to records. Avoid a collection refresh or layout shift that needlessly interrupts this work.
@@ -24,6 +26,6 @@ Distinguish invalid input from permission, connectivity, and system failures so 
 
 ## Settings and operational indicators
 
-Design settings as a task-oriented workspace: group by user goals, add search when scale or discovery warrants it, keep row geometry consistent, and associate labels clearly with controls. Support contextual editing, progressive disclosure, and predictable return paths. Avoid fragmenting one task across forms or cards, repeating descriptions, or retaining settings without an established need.
+Design settings as a task-oriented workspace: group by user goals, add search when scale or discovery warrants it, keep row geometry consistent, and associate labels clearly with controls. Keep common work shallow and reveal infrequent or consequential choices contextually. Support contextual editing, progressive disclosure, and predictable return paths. Avoid fragmenting one task across forms or cards, repeating descriptions, or retaining settings without an established need.
 
 Where users can act on meaningful system state, consider compact indicators for health, resource use, or activity. Base them on verified runtime data, make stale or unavailable values clear, and reveal detail contextually so it does not permanently consume the workspace. Preserve accessible names and non-color cues, and place indicators for the relevant viewports and interaction states.
